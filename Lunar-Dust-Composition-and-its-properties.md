@@ -1,5 +1,5 @@
 **Five things you didn’t know about Moon dust**
-**`by Gemma Lavender, 1 April 2015**
+**by Gemma Lavender, 1 April 2015**
 
 **1. You shouldn’t breathe it in.** Following a lunar walk, astronaut Harrison Schmitt noted the smell of Moon dust in the air, like gunpowder. NASA pathologist Russell Kerschmann warned that prolonged exposure to Moon dust could seriously damage human lungs.
 
@@ -10,3 +10,5 @@
 **4. It’s actually mostly glass.** Lunar dust is mostly made up of very fine particles of silicon dioxide glass, plus iron, calcium and magnesium, as well as other trace minerals. It’s all been shattered and ground into a fine powder over billions of years of meteorite impacts.
 
 **5. Astronauts have tasted it.** In the interests of science (as well as pure human curiosity), Apollo astronauts have touched, smelled and even tasted Moon dust. Apparently, it’s as fine as flour but abrasive, plus it both smells and tastes like gunpowder. It’s also clingy and hard to brush off.
+
+**_source:_** www.spaceanswers.com
