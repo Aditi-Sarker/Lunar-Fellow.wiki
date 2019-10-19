@@ -11,6 +11,5 @@
 
 **5. Astronauts have tasted it.** In the interests of science (as well as pure human curiosity), Apollo astronauts have touched, smelled and even tasted Moon dust. Apparently, it’s as fine as flour but abrasive, plus it both smells and tastes like gunpowder. It’s also clingy and hard to brush off.
 
-**6. Electrostatic property.**
 
 **_source:_** www.spaceanswers.com
